@@ -31,7 +31,7 @@
 - [Technique 3 - RCE using a Liferay CMS web-based groovy script console](#Technique-3-RCE-using-a-Liferay-CMS-web-based-groovy-script-console)
 - [Technique 4 - RCE using native functionalities in SAS software](#Technique-4-RCE-using-native-functionalities-in-SAS-software)
 - [Technique 5 - RCE through exploitation of ASP.NET ViewState deserialization in .NET Web applications](#Technique-5-RCE-through-exploitation-of-ASPNET-ViewState-deserialization-in-NET-Web-applications)
-- [Technique - - RCE through exploitation of PHP wrappers in PHP Web applications](#Technique-6-RCE-through-exploitation-of-PHP-wrappers-in-PHP-Web-applications)
+- [Technique 6 - RCE through exploitation of PHP wrappers in PHP Web applications](#Technique-6-RCE-through-exploitation-of-PHP-wrappers-in-PHP-Web-applications)
 - [Technique 7 - RCE through exploitation of insecure Java Remote Method Invocation APIs (Java RMI)](#Technique-7-RCE-through-exploitation-of-insecure-Java-Remote-Method-Invocation-APIs-Java-RMI)
 - [Technique 8 - RCE through exploitation of an open Java Debug Wire Protocol (JDWP) interface](#Technique-8-RCE-through-exploitation-of-an-open-Java-Debug-Wire-Protocol-JDWP-interface)
 - [Technique 9 - RCE through exploitation of an insufficiently hardened Citrix Virtual Apps portal](#Technique-9-RCE-through-exploitation-of-an-insufficiently-hardened-Citrix-Virtual-Apps-portal)
