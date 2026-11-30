@@ -998,7 +998,7 @@ Example 3 - Context: .Net framework > 4,5 and EnableViewStateMac=true and ViewSt
 Very often Citrix portals publish at least Web browser(s) software and MS Office software.</i>
 
 ```
-Example 1 - You have access to Office software (e.g., excel) on the Citrix portal 
+Example 1 - You have access to Office software (e.g., excel) on a Citrix portal 
 
 ➤ Step 1. In Excel,on the File tab, go to Options > Customize Ribbon.
 ➤ Step 2. Under "Customize the Ribbon" and under Main Tabs, select the Developer check box, and then press OK.
@@ -1039,7 +1039,7 @@ Example 1 - You have access to Office software (e.g., excel) on the Citrix porta
 ➤ Step 4. Save and run the macro to excute your commands. 
 ```
 ```
-Example 2 - You have access to a Web browser on the Citrix portal (msedge, firefox, chrome) 
+Example 2 - You have access to a Web browser on a Citrix portal (msedge, firefox, chrome) 
 
 ➤ Step 1. Use one of the multiple Web browser functions to start a Windows file explorer such as for examples:
 	A - "Properties" > "Security" > "Certificates" > "Add or Import" > "Browse" button => Done !
@@ -1069,13 +1069,13 @@ Example 2 - You have access to a Web browser on the Citrix portal (msedge, firef
 ➤ Step 3. Obtain a command prompt (cmd or powershell)		
 ```
 ```
-Example 3 - You have access to the following software on the Citrix portal: SQLDevelopper, WinSCP, Putty, or SAPGui.
+Example 3 - You have access to the following software on a Citrix portal: SQLDevelopper, WinSCP, Putty, or SAPGui.
 	  + Use the "Help" or "About" page to pop-up the default browser (for example by clicking on an URL/HyperLink)
 	  + Use the "Print" or "Save" or "Import" or "Export" function to pop-up a Windows file explorer and then create and open an excel file or a .bat file
 	  + Play with the plugins and add-ons 
 ```
 ```
-Example 4 - You have access to tAdobe PDF file reader on the Citrix portal
+Example 4 - You have access to the 'Adobe PDF file reader' software on a Citrix portal
 	  + Use the "Save as" or "Print" function to pop-up a Windows file explorer and then create and open an excel file or a .bat file
 	  + Use the "Browser" function to browse local and network share folders and then escape from the CITRIX restricted environment/sandbox
 ```
@@ -1087,7 +1087,7 @@ Example 5 - Alter the default .ICA file (e.g., Application-cible.ICA)
 	    > InitialProgram=explorer.exe
 ```
 ```
-Example 6 - Use keyboard shortcuts and hotkeys to break-out from the Citrix restricted environement
+Example 6 - Use keyboard shortcuts and hotkeys to break-out from a Citrix restricted environment
 > Ctrl + h				View History
 > Ctrl + n				New Browser
 > Shift + Left Click	New Browser 
