@@ -35,6 +35,7 @@
 - [Technique 7 - RCE through exploitation of insecure Java Remote Method Invocation APIs (Java RMI)](#Technique-7-RCE-through-exploitation-of-insecure-Java-Remote-Method-Invocation-APIs-Java-RMI)
 - [Technique 8 - RCE through exploitation of an open Java Debug Wire Protocol (JDWP) interface](#Technique-8-RCE-through-exploitation-of-an-open-Java-Debug-Wire-Protocol-JDWP-interface)
 - [Technique 9 - RCE through exploitation of an insufficiently hardened Citrix Virtual Apps portal](#Technique-9-RCE-through-exploitation-of-an-insufficiently-hardened-Citrix-Virtual-Apps-portal)
+- ...
 
 #### III. List of common paths for the DocumentRoot directory (Web root directory) [LINK](#III-List-of-common-paths-for-the-DocumentRoot-directory-Web-root-directory)
 #### IV. Usefull Github links for Webshells [LINK](#IV-Usefull-Github-links-for-Webshells)
