@@ -1111,14 +1111,21 @@ Example 6 - Use keyboard shortcuts and hotkeys to break-out from a Citrix restri
 
 ### III. List of common paths for the DocumentRoot directory (Web root directory)
 ```
-➤ XAMP (Windows) = "c:\XAMPP\htdocs"
-➤ IIS (Windows) = "C:\inetpub\wwwroot"
-➤ Websphere (Windows) = "c:/program files/ibm http server/htdocs" or "C:\WebSphere\IHS"
-➤ Apache(Linux) = '/var/www' (configuration found in the file '/etc/httpd/conf/httpd.conf' or '/etc/apache2/sites-available/default')
-➤ Apache(Linux) = "/var/www/html/example.com/"
-➤ Apache(Unix) = “/usr/local/Apache2.2/htdocs”
-➤ Apache(Windows) =  “C:/Program Files/Apache Software Foundation/Apache2.2/htdocs/”
-➤ NGINX (Linux) = '/data/www' or '/data/w3' or "/usr/local/nginx/html' (configuration files can be found in the directory: '/usr/local/nginx/conf' or /etc/nginx' or '/usr/local/etc/nginx')
+➤ XAMP/WAMP (Windows) = "c:\XAMPP\htdocs\" or "C:\wamp64\www\"
+➤ IIS (Windows) = "C:\inetpub\wwwroot\"
+➤ Apache (Linux) = '/var/www' (configuration found in the file '/etc/httpd/conf/httpd.conf' or '/etc/apache2/sites-available/default')
+➤ Apache (Linux) = "/var/www/html/example.com/"
+➤ Apache (Unix) = “/usr/local/Apache2.2/htdocs/”
+➤ Apache (Windows) = "C:\Program Files\Apache Software Foundation\Apache2.2\htdocs\"
+➤ Apache Tomcat (Windows) = "C:\Program Files\Apache Software Foundation\Tomcat 11.0\webapps\" or "C:\Tomcat11\webapps\"
+➤ Apache Tomcat (Linux) = "/var/lib/tomcat11/webapps/" or "/opt/tomcat/webapps/" or "/usr/local/tomcat/webapps/"
+➤ NGINX (Linux) = '/data/www/' or '/data/w3/' or '/var/www/html/' or '/usr/share/nginx/html/' or "/usr/local/nginx/html/' (config files can be found in the directory: '/usr/local/nginx/conf' or /etc/nginx' or '/usr/local/etc/nginx')
+➤ NGINX (Windows) = "C:\nginx\html\"
+➤ WebSphere (Windows) = "C:\program files\ibm http server\htdocs\" or "C:\WebSphere\IHS\"
+➤ WebSphere (Linux) = "/opt/IBM/WebSphere/AppServer/profiles/AppSrv01/installedApps/" or "/opt/IBM/HTTPServer/htdocs/" (IBM HTTP Server document root)
+➤ WebLogic (Windows) = "C:\Oracle\Middleware\user_projects\domains\base_domain\autodeploy\" or "C:\Oracle\Middleware\user_projects\domains\base_domain\"
+➤ WebLogic (Windows) = "/u01/app/oracle/middleware/user_projects/domains/base_domain/autodeploy/" or "/u01/app/oracle/middleware/user_projects/domains/base_domain/servers/ManagedServer1/tmp/_WL_user/" or "/opt/weblogic/applications/"
+➤ ...
 ```
 
 -----------------
@@ -1147,6 +1154,8 @@ Example 6 - Use keyboard shortcuts and hotkeys to break-out from a Citrix restri
 | Webshell for pivoting (TCP tunnelling over HTTP) | https://github.com/blackarrowsec/pivotnacci |
 | Webshell for pivoting (TCP tunnelling over HTTP) | https://github.com/L-codes/Neo-reGeorg |
 | Webshell for pivoting (TCP tunnelling over HTTP) | https://github.com/SecarmaLabs/chunkyTuna |
+| Webshell for privesc | https://github.com/blackarrowsec/redteam-research/tree/master/Hanshell |
+
 
 -----------------
 
