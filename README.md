@@ -1124,7 +1124,7 @@ Example 6 - Use keyboard shortcuts and hotkeys to break-out from a Citrix restri
 ➤ WebSphere (Windows) = "C:\program files\ibm http server\htdocs\" or "C:\WebSphere\IHS\"
 ➤ WebSphere (Linux) = "/opt/IBM/WebSphere/AppServer/profiles/AppSrv01/installedApps/" or "/opt/IBM/HTTPServer/htdocs/" (IBM HTTP Server document root)
 ➤ WebLogic (Windows) = "C:\Oracle\Middleware\user_projects\domains\base_domain\autodeploy\" or "C:\Oracle\Middleware\user_projects\domains\base_domain\"
-➤ WebLogic (Windows) = "/u01/app/oracle/middleware/user_projects/domains/base_domain/autodeploy/" or "/u01/app/oracle/middleware/user_projects/domains/base_domain/servers/ManagedServer1/tmp/_WL_user/" or "/opt/weblogic/applications/"
+➤ WebLogic (Linux) = "/u01/app/oracle/middleware/user_projects/domains/base_domain/autodeploy/" or "/u01/app/oracle/middleware/user_projects/domains/base_domain/servers/ManagedServer1/tmp/_WL_user/" or "/opt/weblogic/applications/"
 ➤ ...
 ```
 
