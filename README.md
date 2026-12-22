@@ -26,17 +26,17 @@
 - ...
 
 #### II. Classic Web RCE techniques
-- [Technique 1 - RCE through IBM DOMINO’s Web administration console](#Technique-1-Remote-Code-Execution-Through-IBM-Domino-Web-Administration-Console)
-- [Technique 2 - RCE through the Web-based Groovy script console in JENKINS](#Technique-2-Remote-Code-Execution-Through-the-Web-Based-Groovy-Script-Console-in-Jenkins)
-- [Technique 3 - RCE through the Web-based Groovy script console in LIFERAY CMS](#Technique-3-Remote-Code-Execution-Through-the-Web-Based-Groovy-Script-Console-in-Liferay-CMS)
-- [Technique 4 - RCE through native functionality in SAS software](#Technique-4-Remote-Code-Execution-Through-native-functionality-in-SAS-software)
-- [Technique 5 - RCE through insecurely configured ASP.NET ViewState](#Technique-5-Remote-Code-Execution-Through-Insecurely-Configured-ASP.NET-ViewState)
-- [Technique 6 - RCE through the exploitation of PHP Wrappers in PHP Web applications](#Technique-6-Remote-Code-Execution-Through-the-exploitation-of-PHP-Wrappers-in-PHP-Web-applications)
-- [Technique 7 - RCE through misconfigured Xdebug in a PHP Web application](#Technique-7-Remote-Code-Execution-through-misconfigured-Xdebug-in-a-PHP-Web-Application)
-- [Technique 8 - RCE through misconfigured JAVA Remote Method Invocation APIs (Java RMI)](#Technique-8-Remote-Code-Execution-Through-Misconfigured-Java-RMI)
-- [Technique 9 - RCE through an exposed JAVA Debug Wire Protocol (JDWP) interface](#Technique-9-Remote-Code-Execution-Through-an-Exposed-Java-Debug-Wire-Protocol-JDWP-interface)
-- [Technique 10 - RCE through security weaknesses in a CITRIX virtual apps porta](#Technique-10-emote-Code-Execution-Through-Security-Weaknesses-in-a-Citrix-Virtual-Apps-portal)
-- [Technique 11 - RCE through the exploitation of unpatched vulnerabilities](#Technique-11-Remote-Code-Execution-Through-the-Exploitation-of-Unpatched-Vulnerabilities)
+- [Technique 1 - RCE through IBM DOMINO’s Web administration console](#technique-1-remote-code-execution-through-ibm-dominos-web-administration-console)
+- [Technique 2 - RCE through the Web-based Groovy script console in JENKINS](#technique-2-remote-code-execution-through-the-web-based-groovy-script-console-in-jenkins)
+- [Technique 3 - RCE through the Web-based Groovy script console in LIFERAY CMS](#technique-3-remote-code-execution-through-the-web-based-groovy-script-console-in-liferay-cms)
+- [Technique 4 - RCE through native functionality in SAS software](#technique-4-remote-code-execution-through-native-functionality-in-sas-software)
+- [Technique 5 - RCE through insecurely configured ASP.NET ViewState](#technique-5-remote-code-execution-through-insecurely-configured-aspnet-viewstate)
+- [Technique 6 - RCE through the exploitation of PHP Wrappers in PHP Web applications](#technique-6-remote-code-execution-through-the-exploitation-of-php-wrappers-in-php-web-applications)
+- [Technique 7 - RCE through misconfigured Xdebug in a PHP Web application](#technique-7-remote-code-execution-through-misconfigured-xdebug-in-a-php-web-application)
+- [Technique 8 - RCE through misconfigured JAVA Remote Method Invocation APIs (Java RMI)](#technique-8-remote-code-execution-through-misconfigured-java-rmi)
+- [Technique 9 - RCE through an exposed JAVA Debug Wire Protocol (JDWP) interface](#technique-9-remote-code-execution-through-an-exposed-java-debug-wire-protocol-jdwp-interface)
+- [Technique 10 - RCE through security weaknesses in a CITRIX virtual apps porta](#technique-10-remote-code-execution-through-security-weaknesses-in-a-citrix-virtual-apps-portal)
+- [Technique 11 - RCE through the exploitation of unpatched vulnerabilities](#technique-11-remote-code-execution-through-the-exploitation-of-unpatched-vulnerabilities)
 - ...
 
 #### III. List of common paths for the DocumentRoot directory (Web root directory) [LINK](#III-List-of-common-paths-for-the-DocumentRoot-directory-Web-root-directory)
