@@ -35,7 +35,7 @@
 - [Technique 7 - RCE through misconfigured Xdebug in a PHP Web application](#technique-7-remote-code-execution-through-misconfigured-xdebug-in-a-php-web-application)
 - [Technique 8 - RCE through misconfigured JAVA Remote Method Invocation APIs (Java RMI)](#technique-8-remote-code-execution-through-misconfigured-java-rmi)
 - [Technique 9 - RCE through an exposed JAVA Debug Wire Protocol (JDWP) interface](#technique-9-remote-code-execution-through-an-exposed-java-debug-wire-protocol-jdwp-interface)
-- [Technique 10 - RCE through security weaknesses in a CITRIX virtual apps porta](#technique-10-remote-code-execution-through-security-weaknesses-in-a-citrix-virtual-apps-portal)
+- [Technique 10 - RCE through security weaknesses in a CITRIX virtual apps portal](#technique-10-remote-code-execution-through-security-weaknesses-in-a-citrix-virtual-apps-portal)
 - [Technique 11 - RCE through the exploitation of unpatched vulnerabilities](#technique-11-remote-code-execution-through-the-exploitation-of-unpatched-vulnerabilities)
 - ...
 
